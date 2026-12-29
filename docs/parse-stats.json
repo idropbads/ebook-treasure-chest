@@ -1,9 +1,9 @@
 {
-  "total_files": 1551,
-  "success_files": 1550,
+  "total_files": 1560,
+  "success_files": 1559,
   "error_files": 1,
-  "total_books": 6454,
-  "categories_count": 1550,
+  "total_books": 5689,
+  "categories_count": 1559,
   "top_categories": {
     "世界": 92,
     "人物": 77,
@@ -14,7 +14,6 @@
     "思想": 47,
     "人类": 47,
     "古典": 43,
-    "编程": 43,
     "逻辑": 42,
     "诗词": 42,
     "未来": 40,
@@ -24,7 +23,8 @@
     "方法": 37,
     "创新": 36,
     "运营": 34,
-    "情绪": 31
+    "情绪": 31,
+    "企业": 31
   },
   "error_file_list": [
     "/home/runner/work/ebook-treasure-chest/ebook-treasure-chest/md/热门分类.md"
